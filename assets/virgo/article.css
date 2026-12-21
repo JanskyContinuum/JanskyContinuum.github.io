@@ -1,0 +1,152 @@
+#virgo {
+  --gap: clamp(8px, 1.4vw, 16px);
+  --wide: min(880px, 100vw - 64px);
+}
+
+#virgo h1, #virgo h2 {
+  line-height: 1.23;
+  text-wrap: balance;
+}
+
+#virgo h2 {
+  margin: 2.2rem 0 1rem;
+}
+
+#virgo p {
+  text-align: left;
+  hyphens: none;
+}
+
+#virgo h1 + p {
+  margin: 0 0 1.5rem;
+  color: #bdbdbd;
+}
+
+#virgo figure {
+  min-width: 0;
+  margin: 0;
+}
+
+#virgo .intro, #virgo .virgo-pair, #virgo .deployment {
+  width: max(100%, var(--wide));
+  margin: 1.7rem 0 1.7rem 50%;
+  transform: translateX(-50%);
+}
+
+#virgo .intro {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  width: max(100%, (100% + var(--wide)) / 2);
+  margin-left: 0;
+  transform: none;
+  gap: 2rem;
+  align-items: center;
+}
+
+#virgo .intro p:first-child { margin-top: 0; }
+#virgo .intro p:last-child { margin-bottom: 0; }
+
+#virgo .photos, #virgo .deployment {
+  display: flex;
+  gap: var(--gap);
+}
+
+#virgo .photos a {
+  flex: 1;
+  min-width: 0;
+  cursor: zoom-in;
+}
+
+#virgo img, #virgo video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
+
+#virgo figcaption {
+  margin: 0.65rem auto 0;
+  color: #c1c1c1;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#virgo .deployment {
+  align-items: flex-start;
+}
+
+#virgo .clip {
+  position: relative;
+  width: 26.4%;
+}
+
+#virgo .clip button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  font: inherit;
+  white-space: nowrap;
+  background: rgb(0 0 0 / 80%);
+  color: white;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 0.6rem 1rem;
+}
+
+#virgo video {
+  max-height: 55vh;
+  object-fit: contain;
+  background: black;
+}
+
+#virgo .virgo-field { flex: 1; }
+#virgo .virgo-site { margin: 1.7rem auto; }
+#virgo .virgo-portrait { max-width: 390px; margin: 1.7rem auto; }
+
+#virgo-viewer {
+  background: transparent;
+  color: white;
+  padding: 0;
+  border: 0;
+  max-width: 96vw;
+}
+
+#virgo-viewer::backdrop { background: rgb(0 0 0 / 94%); }
+html:has(#virgo-viewer[open]) { overflow: hidden; }
+
+#virgo-viewer img {
+  display: block;
+  max-width: 96vw;
+  max-height: calc(100dvh - 90px);
+  margin: auto;
+  object-fit: contain;
+}
+
+#virgo-viewer div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+#virgo-viewer button {
+  background: none;
+  border: 0;
+  color: #ff9800;
+  font: inherit;
+  padding: 0.7rem 0.55rem;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  #virgo h1 { font-size: 1.75rem; }
+  #virgo h2 { font-size: 1.35rem; }
+  #virgo .intro, #virgo .deployment { display: block; }
+  #virgo .virgo-lead { max-width: 370px; margin: 1.3rem auto; }
+  #virgo .clip { width: min(100%, 29vh); margin: 0 auto 1.5rem; }
+}
