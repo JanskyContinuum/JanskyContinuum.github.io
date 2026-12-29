@@ -66,6 +66,27 @@ li {
     margin-bottom: 10px;
 }
 
+.project-summary {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin: 0.6rem 0 1.2rem;
+    color: #c1c1c1;
+    font-size: 0.94rem;
+    line-height: 1.5;
+}
+
+.project-summary img {
+    display: block;
+    border-radius: 6px;
+}
+
+@media (max-width: 550px) {
+    .project-summary { display: flow-root; }
+    .project-summary a { float: left; margin: 0.25rem 0.85rem 0.3rem 0; }
+    .project-summary img { width: 96px; height: auto; }
+}
+
 .project-image{
     margin:2rem auto;
     max-width:850px;

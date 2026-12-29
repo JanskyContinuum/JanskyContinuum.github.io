@@ -1,0 +1,57 @@
+#rf-power h1, #rf-power h2 {
+  line-height: 1.23;
+  text-wrap: balance;
+}
+
+#rf-power h2 {
+  margin: 2.2rem 0 1rem;
+}
+
+#rf-power p {
+  text-align: left;
+  hyphens: none;
+}
+
+#rf-power h1 + p {
+  margin: 0 0 1.5rem;
+  color: #bdbdbd;
+}
+
+#rf-power figure {
+  width: clamp(100%, 100vw - 64px, 880px);
+  margin: 1.7rem 0 1.7rem 50%;
+  transform: translateX(-50%);
+}
+
+#rf-power figure a {
+  display: block;
+  cursor: zoom-in;
+}
+
+#rf-power img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
+
+#rf-power figcaption {
+  max-width: 700px;
+  margin: 0.65rem auto 0;
+  color: #c1c1c1;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#rf-power .equation {
+  margin: 1.6rem auto;
+  font-size: clamp(1rem, 5vw, 1.4rem);
+  overflow-x: auto;
+}
+
+@media (max-width: 720px) {
+  #rf-power h1 { font-size: 1.75rem; }
+  #rf-power h2 { font-size: 1.35rem; }
+}

@@ -3,6 +3,9 @@ description: Personal Projects Portfolio
 url: "https://janskycontinuum.github.io"
 baseurl: ""
 
+exclude:
+  - "assets/signal-2026-11-05-*.jpg"
+
 collections:
   projects:
     output: true
