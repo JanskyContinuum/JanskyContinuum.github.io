@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "Meteor satellite HRPT signal demodulator in Simulink"
+thumbnail: /assets/thumbnails/meteor.webp
+description: "A Simulink receiver that recovers bits from Meteor weather satellite recordings using matched filtering, timing recovery and BPSK demodulation."
 ---
 
 # Meteor HRPT Signal Demodulator in Simulink

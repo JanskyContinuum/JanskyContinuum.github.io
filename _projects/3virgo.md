@@ -1,7 +1,9 @@
 ---
 layout: default
-title: "Building Solar Power Systems for Virgo’s Seismic Monitoring Network"
+title: "Solar Power for Virgo’s Seismic Stations at the European Gravitational Observatory"
 permalink: /projects/virgo-seismic-stations.html
+thumbnail: /assets/thumbnails/virgo.webp
+description: "I built solar-powered enclosures for outdoor seismic sensors at the University of Warsaw Astronomical Observatory and helped install them at Virgo in Italy."
 ---
 
 <link rel="stylesheet" href="../assets/virgo/article.css">
@@ -9,7 +11,7 @@ permalink: /projects/virgo-seismic-stations.html
 
 <article id="virgo" lang="en" markdown="1">
 
-# Building Solar Power Systems for Virgo’s Seismic Monitoring Network
+# Solar Power for Virgo’s Seismic Stations at the European Gravitational Observatory
 
 *University of Warsaw Astronomical Observatory · October – November 2026*
 

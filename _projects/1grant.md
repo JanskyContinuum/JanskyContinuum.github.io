@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "WUT's first Ground Station - LEO Satellite Tracking"
+thumbnail: /assets/thumbnails/ground-station.webp
+description: "A prototype ground station for tracking low Earth orbit satellites, with Python rotor control and an SDR receiver for weather satellite imagery."
 ---
 
 # Building a Ground Station for LEO Satellite Reception

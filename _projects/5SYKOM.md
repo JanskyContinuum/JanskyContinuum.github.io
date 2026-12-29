@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "Custom FPU Coprocessor & Linux Kernel Driver (C, Verilog)"
+thumbnail: /assets/thumbnails/fpu.webp
+description: "A Verilog coprocessor that adds numbers in a custom 64-bit floating-point format, with a Linux driver that exposes the hardware through sysfs."
 ---
 
 # Custom FPU Coprocessor & Linux Kernel Driver (RISC-V)

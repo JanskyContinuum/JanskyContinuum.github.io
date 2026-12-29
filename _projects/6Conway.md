@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "ConwayScope - Cellular Automata Matrix (C++)"
+thumbnail: /assets/thumbnails/conway.webp
+description: "An Arduino-driven 16 × 16 LED matrix displays a movable window into a larger simulation of Conway’s Game of Life written in C++."
 ---
 
 # ConwayScope

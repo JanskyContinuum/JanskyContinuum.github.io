@@ -1,6 +1,8 @@
 ---
 layout: default
 title: "CHIP-8 Emulator (C++)"
+thumbnail: /assets/thumbnails/chip8.webp
+description: "A C++ interpreter for the 35 CHIP-8 opcodes, tested by running Pong and Space Invaders on a virtual 64 × 32 pixel display."
 ---
 
 # CHIP-8 Interpreter
